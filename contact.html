@@ -1,0 +1,46 @@
+<?php 
+    $name =$_POST["name"];
+    $email=$_POST["email"];
+    $message=$_POST["message"];
+    
+if($_SERVER["REQUEST_METHOD"] =="POST"){
+    $name =
+    htmlspecialchars($_POST["name"]);
+    $email = 
+    htmlspecialchars($_POST["email"]);
+    $message=
+    htmlspecialchars($_POST["message"]);
+    print"<h2>Thank you,$name!</h2>";
+    print" <p>Your message has been received.</p>";
+    print"<p>Email:$email</p>";
+    print"<a
+    href="contact.html">Go Back</a>";
+}
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact-page.css">
+</head>
+<body>
+    <header><h1>Contact Me</h1></header>
+<section class="contact-container">
+
+<form action="contact.php" method="post">
+    <label>Name</label>
+<input type="text" name="name" placeholder="Enter your name" required>
+<label> Email</label>
+<input type="email" name="email" placeholder="Enter your email" required>
+<label> Message</label>
+<textarea name="message"  placeholder="Your message" required></textarea>
+<button type="submit">Send Message</button>
+ </form>
+</section>
+    
+</body>
+</html>

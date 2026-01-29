@@ -1,0 +1,38 @@
+@charset "utf-8";
+header{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10px;
+}
+header img{
+    height: 45px;;
+    width: 250px;
+    }
+header ul{
+    display: flex;
+    justify-content: end;
+    list-style-type: none;
+    gap: 10px;
+    padding: 2px;
+    border: 2px solid #333333;
+    margin-right: auto;
+}
+h2{
+   text-align: center;
+    align-items: center;
+    border-bottom: solid;
+    background-color: grey;
+    padding-left: 1px;
+    padding-right: 1px;
+    }
+    .chobi{
+    width: 99%;
+    height:60%;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    padding: auto;
+    border: 5px solid yellowgreen;
+}

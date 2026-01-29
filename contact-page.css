@@ -1,0 +1,39 @@
+@charset"utf-8";
+header{
+    display: flex;
+    justify-content: center;
+    color:green;
+}
+.contact-container{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+form{
+    background-color: antiquewhite;
+    padding: 25px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+}
+label{
+    display: block;
+    margin-top: 15px;
+}
+input,textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+button{
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background: #222;
+    color: darkgrey;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background: #444;
+}

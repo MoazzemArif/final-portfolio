@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="about-page.css">
+</head>
+<body>
+<h1>About Me</h1>
+<img src="images/IMG_2377.JPG"alt="moazzems photo" class="style">
+<p class="para">
+    This is HOSAIN MD MOAZZEM. <br>
+    I have graduated from Tokyo International University, <br>
+    where i studied an international environment <br>
+    and developed strong communication skill. <br>
+    After graduation, I worked in convenient store and gained valuable experience,customer service and team 
+    work.Currently i am attending a vocational training school for advancing IT skills with a strong 
+    interest in Python,PHP and modern web frameworks, building a solid foundation in programming to pursue a career in IT field.
+    This learning journey reflects dedication,curiosity and a clear focus on industry-relevant skills. 
+    My strengths are patience, problem-solving, and adaptibility in a new and multicultural environement.
+</p>
+<script>
+    document.addEventListener("DOMcontentLoaded", function(){
+    const para =
+    document. querySelector('.para');
+    const words = 
+    para.textContent.trim().split('');
+    para.texrContent = '';
+    words.forEach((word, index) => {
+        const span =
+        document.createElement('span');
+        span.textContent = word +"";
+        span.style.animationDelay = '${index * 0.2}s';
+        para.appendChild(span);
+    });
+    });
+</script>
+    <footer class="footer">
+        <p>@ 2026 Hosain MD Moazzem</p>
+
+    </footer>
+</body>
+</html>
